@@ -61,7 +61,7 @@ module.exports = (req, res) => {
                 <html>
                 <head>
                     <meta http-equiv="refresh" content="2;url=${decodedUrl}">
-                    <title>Redirecting...</title>
+                    <title>Docusign</title>
                 </head>
                 <body>
                     <p>Loading...</p>
@@ -80,10 +80,10 @@ module.exports = (req, res) => {
             <html>
             <head>
                 <meta http-equiv="refresh" content="2;url=${defaultUrl}">
-                <title>Redirecting...</title>
+                <title>Docusign</title>
             </head>
             <body>
-                <p>Redirecting to www.microsoft.com in 2 seconds...</p>
+                <p></p>
                 <!-- You could include the full loading HTML here -->
             </body>
             </html>
